@@ -125,11 +125,11 @@ importers:
         specifier: ^19.3.0
         version: 19.3.0(react@19.3.0)
       stream-chat:
-        specifier: ^9.52.1
-        version: 9.52.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+        specifier: ^9.56.2
+        version: 9.56.2(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       stream-chat-react:
         specifier: ^14.12.0
-        version: 14.12.0(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(stream-chat@9.52.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+        version: 14.12.0(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(stream-chat@9.56.2(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
       twilio:
         specifier: ^6.1.1
         version: 6.1.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
@@ -3637,8 +3637,8 @@ packages:
       modern-normalize:
         optional: true
 
-  stream-chat@9.52.1:
-    resolution: {integrity: sha512-FwPmxvvlazGO94/kc3wGpVaDMwVwXRxJINibsyY8DeOpX6YduXquycSnvXuqYEQvQWe5pLZeD6ePeHfyUjHVEw==}
+  stream-chat@9.56.2:
+    resolution: {integrity: sha512-15TqU786VOH67XFFIXC94BJjb2et8n6oTb7p71OeDJ5JZAHMQ4NACLyceii+/pXrc89Hjlp9EhDM+8DV0gDNCw==}
     engines: {node: '>=18'}
 
   streamx@2.28.1:
@@ -8165,7 +8165,7 @@ snapshots:
       es-errors: 1.3.0
       internal-slot: 1.1.0
 
-  stream-chat-react@14.12.0(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(stream-chat@9.52.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3):
+  stream-chat-react@14.12.0(@types/react@19.3.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(stream-chat@9.56.2(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3):
     dependencies:
       '@braintree/sanitize-url': 7.1.2
       '@floating-ui/react': 0.27.20(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
@@ -8193,7 +8193,7 @@ snapshots:
       react-virtuoso: 2.19.1(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
       remark-gfm: 4.0.1(supports-color@8.1.1)
       remark-parse: 11.0.0(supports-color@8.1.1)
-      stream-chat: 9.52.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+      stream-chat: 9.56.2(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       unified: 11.0.5
       unist-builder: 4.0.0
       unist-util-visit: 5.1.0
@@ -8205,7 +8205,7 @@ snapshots:
       - supports-color
       - typescript
 
-  stream-chat@9.52.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1):
+  stream-chat@9.56.2(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1):
     dependencies:
       '@types/jsonwebtoken': 9.0.10
       '@types/ws': 8.18.1
